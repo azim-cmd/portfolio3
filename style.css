@@ -267,3 +267,22 @@ nav ul li a:hover::after{
     height: 100%;
 }
 
+
+/* --------Contact---------*/
+
+.contact-left{
+    flex-basis: 35%;
+}
+
+.contact-right{
+    flex-basis: 60%;
+}
+
+.contact-left p{
+    margin-top: 10px;
+}
+
+.contact-left p:hover{
+    color: #ff004f;
+}
+
