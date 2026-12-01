@@ -280,9 +280,11 @@ nav ul li a:hover::after{
 
 .contact-left p{
     margin-top: 10px;
+    transition: transform 0.5s;
 }
 
 .contact-left p:hover{
     color: #ff004f;
+    transform: translateX(5px);
 }
 
