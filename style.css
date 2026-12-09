@@ -295,6 +295,8 @@ nav ul li a:hover::after{
     background-color: #ff004f;
     border-width: 1px;
     border-color: #ff004f;
+    font-weight: bolder;
+    color: white;
 }
 
 .btn a{
