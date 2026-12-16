@@ -327,3 +327,7 @@ form .btn2{
     cursor: pointer;
 }
 
+.copyright{
+    width: 100%;
+    text-align: center;
+}
