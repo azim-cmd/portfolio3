@@ -15,7 +15,7 @@ body{
     height: 100vh;
     /* background-image: url(images/rayBeyblade.jpg);
     background-size: cover; */
-    background-position: center;
+    /* background-position: center; */
 }
 
 .container{
@@ -334,4 +334,10 @@ form .btn2{
     background-color: #262626;
     font-weight:700;
     margin-top: 20px;
+}
+
+/*-----------css for small screen---------*/
+
+@media only screen and (max-width: 600px) {
+    
 }
