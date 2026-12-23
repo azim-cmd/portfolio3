@@ -338,6 +338,23 @@ form .btn2{
 
 /*-----------css for small screen---------*/
 
+nav .fas{
+    display: none;
+}
+
 @media only screen and (max-width: 600px) {
-    
+    nav .fas{
+        display: block;
+        font-size: 20px;
+    }
+
+    nav ul{
+        background-color: #ff004f;
+        position: fixed;
+        top: 0;
+        right: 0;
+        width: 200px;
+        height: 100vh;
+        padding-top: 50px;
+    }
 }
